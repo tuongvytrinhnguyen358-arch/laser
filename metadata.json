@@ -1,0 +1,6 @@
+{
+  "name": "Remix Thí nghiệm Quang học 3D — KHTN 9",
+  "description": "Mô phỏng thí nghiệm quang học phẳng 3D tương tác chuẩn Định luật Snell với đèn laser 3 tia, lăng kính và các loại thấu kính theo SGK KHTN 9.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
